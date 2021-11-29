@@ -163,10 +163,9 @@ export PATH=/usr/local/opt/ruby/bin:$PATH
 ign gazebo -v4 -g 
 ```
 
-You should get the window:
+You should see the window:
 
-
-
+![ign-gazebo-metal-shapes](https://github.com/srmainwaring/ign-rendering/wiki/images/ign-gazebo-metal-shapes.png)
 
 
 
