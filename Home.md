@@ -126,3 +126,50 @@ The standard method to build the libraries is to use the `colcon` build tool in 
 colcon build --cmake-args -DBUILD_TESTING=OFF --merge-install --continue-on-error
 ``` 
 
+### Test Ignition Gazebo
+
+Edit the XML for the `MinimalScene` plugin in `~/.ignition/gazebo/7/gui.config` to use the Metal render system by adding the `<render_system>metal</render_system>` element:
+
+```xml
+<plugin filename="MinimalScene" name="3D View">
+    <ignition-gui>
+        <title>3D View</title>
+        ...
+    </ignition-gui>
+    <engine>ogre2</engine>
+    <scene>scene</scene>
+    <ambient_light>0.4 0.4 0.4</ambient_light>
+    <background_color>0.8 0.8 0.8</background_color>
+    <camera_pose>-6 0 6 0 0.5 0</camera_pose>
+    <render_system>metal</render_system>
+</plugin>
+```
+
+On macOS the method used to start the Gazebo server and gui by forking the process in ruby will not work. Instead you must start the processes in separate terminals.
+
+Start the server:
+
+```bash
+source ./install/setup.zsh
+export PATH=/usr/local/opt/ruby/bin:$PATH
+ign gazebo -v4 -s shapes.sdf 
+```
+
+Start the client:
+
+```bash
+source ./install/setup.zsh
+export PATH=/usr/local/opt/ruby/bin:$PATH
+ign gazebo -v4 -g 
+```
+
+You should get the window:
+
+
+
+
+
+
+
+
+
