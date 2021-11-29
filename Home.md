@@ -65,6 +65,29 @@ git checkout feature/ign-gazebo7-metal
 
 3. Confirm the source branches
 
+Use `colcon graph` to provide an overview of the library versions and dependencies:
+
+```bash
+% colcon graph                  
+ignition-cmake2       + ***************
+ignition-tools         +    *  *. ...**
+ignition-math6          + *****.*******
+ignition-utils1          +* *..**.*..**
+ignition-common4          +  ** *******
+ignition-msgs8             + * *  .****
+sdformat12                  +   *   ** 
+ignition-fuel_tools7         +       * 
+ignition-plugin1              + ****.**
+ignition-transport11           +  *****
+ignition-physics5               +    * 
+ignition-rendering7              + ***.
+ignition-tutorials                +    
+ignition-gui6                      + **
+ignition-sensors6                   +* 
+ignition-gazebo7                     + 
+ignition-launch5                      +
+```
+
 It's a good idea to check the branches being used for each Ignition library. These instructions use the following:
 
 ```bash
@@ -95,6 +118,11 @@ $ git branch -a
 
 etc.
 
+### Build the Ignition source code
 
+The standard method to build the libraries is to use the `colcon` build tool in the workspace:
 
+```bash
+colcon build --cmake-args -DBUILD_TESTING=OFF --merge-install --continue-on-error
+``` 
 
