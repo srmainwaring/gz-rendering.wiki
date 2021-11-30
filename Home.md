@@ -29,7 +29,7 @@ In the following we suppose that you have your Ignition source code in the folde
 You need patches from the following branches:
 
 - https://github.com/srmainwaring/ign-common/tree/feature/ign-common4-metal
-- https://github.com/srmainwaring/ign-rendering/tree/feature/metal-simple_demo_qml
+- https://github.com/ignitionrobotics/ign-rendering/tree/main
 - https://github.com/srmainwaring/ign-gui/tree/feature/ign-gui6-metal
 - https://github.com/srmainwaring/ign-gazebo/tree/feature/ign-gazebo7-metal
 
@@ -45,8 +45,7 @@ git checkout feature/ign-common4-metal
 ```bash
 # Enable Ignition to use the Ogre2 Metal render system and add Metal shaders and examples
 cd ~/workspace/src/ign-rendering
-git add remote fork https://github.com/srmainwaring/ign-rendering
-git checkout feature/metal-simple_demo_qml
+git checkout main
 ```
 
 ```bash
@@ -101,7 +100,7 @@ ign-math            ign-math6
 ign-msgs            ign-msgs8
 ign-physics         ign-physics5
 ign-plugin          ign-plugin1
-ign-rendering       feature/metal-simple_demo_qml
+ign-rendering       main
 ign-sensors         ign-sensors6
 ign-tools           ign-tools1
 ign-transport       ign-transport11
