@@ -140,7 +140,7 @@ Edit the XML for the `MinimalScene` plugin in `~/.ignition/gazebo/7/gui.config` 
     <ambient_light>0.4 0.4 0.4</ambient_light>
     <background_color>0.8 0.8 0.8</background_color>
     <camera_pose>-6 0 6 0 0.5 0</camera_pose>
-    <render_system>metal</render_system>
+    <graphics_api>metal</graphics_api>
 </plugin>
 ```
 
